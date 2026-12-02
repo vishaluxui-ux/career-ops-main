@@ -4,6 +4,7 @@ cv-*.md
 article-digest.md
 data/applications.md
 data/pipeline.md
+data/applied-history.md
 data/scan-history.tsv
 reports/*.md
 !reports/.gitkeep
